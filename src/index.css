@@ -79,6 +79,8 @@
   .settings-link:focus-visible, .repository-link:focus-visible, .repository-share:focus-visible { box-shadow: 0 0 0 3px rgba(56,87,233,.18); }
 
   .results-list { min-height: 72px; margin-top: 26px; }
+  .active-filter-summary { margin: 0 0 14px; color: var(--muted); font-size: .84rem; line-height: 1.5; }
+  .active-filter-summary strong { color: var(--ink); font-weight: 720; }
   .repository-stack { display: grid; gap: 12px; }
   .status-message { margin: 28px 0 0; color: var(--muted); text-align: center; font-size: .9rem; }
   .repository-card { border: 1px solid var(--line); border-radius: 16px; background: var(--surface); padding: 21px 22px; box-shadow: 0 3px 8px rgba(25, 38, 75, .025); transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease; }

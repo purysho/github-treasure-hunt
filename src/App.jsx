@@ -12,6 +12,7 @@ import StarBandToggle from "./components/StarBandToggle.jsx";
 import SurpriseButton from "./components/SurpriseButton.jsx";
 import ThirtyMinButton from "./components/ThirtyMinButton.jsx";
 import TokenSettings from "./components/TokenSettings.jsx";
+import { buildFilterSummary } from "./lib/filterSummary.js";
 
 const TOKEN_STORAGE_KEY = "github-treasure-hunt.token.v1";
 
@@ -37,6 +38,7 @@ export default function App() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [token, setToken] = useState(readStoredToken);
   const surpriseDice = useRef(null);
+  const filterSummary = buildFilterSummary(filters);
 
   function handleFailure(error) {
     setRepositories([]);
@@ -204,6 +206,11 @@ export default function App() {
       <RateLimitNotice until={rateLimitUntil} />
 
       <section aria-busy={isLoading} aria-live="polite" className="results-list">
+        {filterSummary ? (
+          <p className="active-filter-summary">
+            <strong>Active filters:</strong> {filterSummary}
+          </p>
+        ) : null}
         {isLoading ? <p className="status-message">Searching GitHub…</p> : null}
         {!isLoading && message ? (
           <p className="status-message">{message}</p>
