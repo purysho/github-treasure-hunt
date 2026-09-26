@@ -154,7 +154,7 @@ Toggles and dice **compose**: dice only randomize dimensions the user left open 
 
 ```
 index.html
-vite.config.js            # base: '/github-treasure-hunt/'  ← required for Pages
+vite.config.js            # base: '/TreasureHunt/'  ← required for Pages
 src/
   main.jsx
   App.jsx
@@ -232,7 +232,7 @@ jobs:
       - uses: actions/deploy-pages@v4
 ```
 
-Remember `base: '/github-treasure-hunt/'` in `vite.config.js` (match the repo name) or Pages serves broken asset paths.
+Remember `base: '/TreasureHunt/'` in `vite.config.js` (match the repo name) or Pages serves broken asset paths.
 
 ---
 

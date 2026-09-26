@@ -4,7 +4,7 @@ GitHub Treasure Hunt is a calm, static discovery engine for open-source gems.
 Search by keyword, browse a topic, narrow the field to hidden gems, or roll the
 dice for a serendipitous repository from GitHub's public search API.
 
-[Open GitHub Treasure Hunt](https://purysho.github.io/github-treasure-hunt/)
+[Open GitHub Treasure Hunt](https://purysho.github.io/TreasureHunt/)
 
 ![GitHub Treasure Hunt discovery interface, with topic filters and a repository search field](docs/screenshot.png)
 
@@ -24,14 +24,14 @@ dice for a serendipitous repository from GitHub's public search API.
   supported devices this opens the native share sheet, otherwise it copies the
   repository link.
 - **Send it to your sky.** Every repo card has a **Send to sky ✦** button that
-  opens [Lodestar](https://purysho.github.io/lodestar/) with the repository
+  opens [Lodestar](https://purysho.github.io/Lodestar/) with the repository
   pre-loaded as a star (tagged `origin: "treasure-hunt"`), so a find you want to
   keep lands in your personal night sky.
 
 ## The trilogy handoff
 
 Treasure Hunt is one of three connected tools. It is a stateless discovery
-engine; [Lodestar](https://purysho.github.io/lodestar/) is the memory layer.
+engine; [Lodestar](https://purysho.github.io/Lodestar/) is the memory layer.
 **Send to sky** encodes the repo into a small payload in the Lodestar URL hash
 (`…/lodestar/#/add?s=<encoded>`) — no backend, no shared storage, the URL is the
 whole wire. The shared payload + encoding contract lives in
@@ -41,7 +41,7 @@ covered by a round-trip test so the sender and receiver never drift.
 ## Quick start
 
 ```sh
-git clone <repository-url> github-treasure-hunt && cd github-treasure-hunt
+git clone <repository-url> TreasureHunt && cd TreasureHunt
 npm install
 npm run dev
 ```
@@ -82,7 +82,7 @@ npm run build
 
 The repository includes a GitHub Pages workflow for `main`. After pushing the
 repository, enable Pages in repository settings and choose **GitHub Actions** as
-the source. Vite is configured for the `/github-treasure-hunt/` base path.
+the source. Vite is configured for the `/TreasureHunt/` base path.
 
 ## Contributing
 

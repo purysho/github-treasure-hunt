@@ -7,8 +7,8 @@ go a long way.
 ## Quick start
 
 ```sh
-git clone https://github.com/purysho/github-treasure-hunt.git
-cd github-treasure-hunt
+git clone https://github.com/purysho/TreasureHunt.git
+cd TreasureHunt
 npm install
 npm run dev
 ```
